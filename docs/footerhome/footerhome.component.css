@@ -1,0 +1,302 @@
+    .site-footer {
+        background-color: #5e2e91;
+        min-height: 300px;
+        margin-top: 80px;
+    }
+
+    .site-footer__content {
+        padding-top: 30px;
+    }
+
+    .site-footer__columns {
+        display: grid;
+        grid-template-columns: 1fr; 
+    }
+
+
+    .site-footer__column {
+        color: white;
+        width: 100%;
+    }
+
+    .site-footer__address{
+        padding-top: 15px;
+        padding-bottom: 2px;
+    }
+
+    .site-footer__column--address{
+        padding: 20px 5px;
+    }
+
+    .site-footer__column--address img{
+        width: 200px;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .site-footer__column--contact{
+        margin-top: 50px;
+    }
+
+    .site-footer__column--support{
+        margin-top: 60px;
+    }
+
+    .site-footer__column--address p {
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .site-footer__title {
+        border-bottom : .5px solid white;
+        padding-bottom: 10px;
+    }
+
+    .site-footer__list li{
+        font-size  : 14px;
+        font-weight: 500;
+        line-height: 40px;
+    }
+
+    .site-footer__list a {
+        text-decoration: none;
+        color: white;
+    }
+
+
+    /* Footer icon contact styles */
+    .site-footer__socials{
+        cursor: pointer;
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .site-footer__social{
+        width: 30px;
+        height: 30px;
+
+        background-color: white;
+        border-radius: 6px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: #5e2e91; 
+        text-decoration: none;
+        line-height: 0;
+    }
+
+    .site-footer__social--tiki{
+        font-size: 12px;
+        font-weight: 700;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .site-footer__social--shopee svg{
+        width: 70%;
+        height: 70%;
+    }
+
+    .site-footer__bottom{
+        padding: 30px 0;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13px;
+        color: white;
+        text-align: center;
+    }
+
+    .site-footer__copyright{
+        font-size: 13px;
+        color: white;
+        text-align: center;
+    }
+
+    .site-footer__bottom p{
+        margin: 5px;
+    }
+
+    @media (min-width: 576px)
+    {
+        .site-footer__column--address {
+            display: flex;
+            flex-direction: row;
+            margin-top: 20px;
+            gap: 15px;
+        }
+
+        .site-footer__address{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+    }
+
+    @media (min-width: 720px)
+    {
+        .site-footer__list{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+        }
+    }
+
+    @media (min-width: 1024px) {
+        .site-footer {
+            background-color: #5e2e91;
+            min-height: 300px;
+        }
+
+        .site-footer__content {
+            padding-top: 30px;
+        }
+
+        .site-footer__columns { 
+            display: grid;
+            /* Muốn các cột tự có width */
+            grid-template-columns: auto auto auto;
+
+            /* Muốn width theo nội dung và tự tạo khoảng cách giữa các cột */
+            /* grid-template-columns: max-content max-content max-content;
+            justify-content: space-between;
+            align-items: start;
+            width: 100%;
+            gap: 50px; */
+        }
+
+        .site-footer__column {
+            width: fit-content;
+            margin-top: 20px !important;
+        }
+/* ///////////////////////////////////////////////////// */
+        
+        .site-footer__column--address{
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            justify-self: start;
+            padding: 20px 5px;
+            gap: 0;
+        }
+
+        .site-footer__address{
+            display: block;
+            height: auto;
+            padding: 0;
+        }
+
+        .site-footer__column--address img{
+            width: 250px;        
+        }
+
+
+/* ///////////////////////////////////////////////////// */
+
+        /* .col-service {
+            justify-self: center;
+        } */
+
+        .site-footer__column--address {
+            padding: 20px 5px;
+            justify-self: start;
+            
+        }
+
+        .site-footer__column--contact {
+            justify-self: center;
+        }
+
+        .site-footer__column--support {
+            justify-self: right;
+        }
+
+        .site-footer__column--address p {
+            font-size: 14px;
+            padding: 5px 5px;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .site-footer__title {
+            border-bottom : .5px solid white;
+            padding-bottom: 10px;
+        }
+
+        .site-footer__list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+
+        .site-footer__list li{
+            font-size  : 14px;
+            font-weight: 500;
+            line-height: 40px;
+        }
+
+        .site-footer__list a {
+            text-decoration: none;
+            color: white;
+        }
+
+        
+
+
+        /* Footer icon contact styles */
+        .site-footer__socials{
+            cursor: pointer;
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .site-footer__social{
+            width: 30px;
+            height: 30px;
+
+            background-color: white;
+            border-radius: 6px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            color: #5e2e91; 
+            text-decoration: none;
+            line-height: 0;
+        }
+
+        .site-footer__social--tiki{
+            font-size: 12px;
+            font-weight: 700;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .site-footer__social--shopee svg{
+            width: 70%;
+            height: 70%;
+        }
+    }

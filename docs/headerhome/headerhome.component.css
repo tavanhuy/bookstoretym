@@ -1,0 +1,391 @@
+/* MOBILE BASE (375PX) */
+
+/* GIAO DIỆN MENU DROPDOWN MOBILE */
+.mobile-menu{
+    display: block;
+    margin-left: 0;
+    flex: 0 0 auto;
+}
+.mobile-menu__toggle{
+    border: none;
+    background-color: white;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.mobile-menu i{
+    font-size: 25px;
+    color: #5f4ecb;
+    padding-top: 1px;
+}
+
+.mobile-menu_list{
+    position: fixed;
+    top: 100%;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px 0;
+    width: 100%;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: var(--layout-spacing);
+    padding-right: var(--layout-spacing);
+    list-style: none;
+}
+/* ------------------------------ */
+
+/* GIAO DIỆN LOGO HEADER */
+.header__logo{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+.logo-header{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* --------------------- */
+
+/* CÁC CSS CHUNG CỦA CÁC DIV, SECTION BAO QUÁT */
+.headerhome{
+    --menu-spaceing: 24px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+    transform: translateY(0);
+    border-bottom: .5px solid #cbcbcb;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.header__bar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: var(--height-header-search);
+}
+/* ------------------------------------------- */
+
+
+
+/* MỤC DỊCH VỤ */
+.header-service{
+    display: flex !important;
+    margin-left: auto;
+    gap: 0;
+    flex: 0 0 auto;
+}
+
+
+/* MỤC THÔNG BÁO */
+.header-service__item{
+    width: 34px;
+    text-align: center;
+    padding-top: 5px;
+}
+.icon-bell{
+    padding-top: 1px;
+    font-size: 22px;
+    color: #3e27d1;
+}
+/* ------------- */
+/* ------------ */
+
+
+
+@media (min-width: 576px) {
+    /* GIAO DIỆN LOGO HEADER */
+    .header__logo{
+        position: static;        
+        transform: none;         /* reset translate */
+        pointer-events: auto;    /* bật lại click */
+    }
+    /* ---------------------- */
+
+    
+    /* MỤC DỊCH VỤ */
+    .header-service{
+        gap: 20px;
+        margin-left: auto;
+    }
+
+    /* CHANGE LANGUAGE */
+    .language-switcher {
+        position: relative;
+        display: flex !important;
+        align-items: center;
+        cursor: pointer;
+        color: #5c2e91;
+        font-size: 14px;
+        user-select: none;
+        border: 1px solid #CDCFD0;
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .dropdown-icon{
+        color: gray;
+        margin-left: 10px;
+        line-height: 0;
+    }
+
+    .icon-flag-vn{
+        display: block;
+        background: url('https://www.fahasa.com/skin/frontend/ma_vanese/fahasa/images/default.svg') no-repeat center center;
+        width: 37px;
+        height: 24px;
+    }
+
+    .icon-flag-en   {
+        display: block;
+        background: url('https://www.fahasa.com/skin/frontend/ma_vanese/fahasa/images/store/english.svg') no-repeat center center;
+        width: 34px;
+        height: 22px;
+        margin-left: 2px; 
+    }
+
+    .language-switcher__dropdown {
+        position: absolute;
+        top: 100%;
+        left: auto;
+        right: 0;
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        list-style: none;
+        padding: 6px 0;
+        width: 100px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        z-index: 1000;
+        margin-top: 2px;
+    }
+
+    .language-switcher__dropdown li {
+        padding: 6px 8px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+    }
+
+    .language-switcher__dropdown li:hover {
+        background: #f2f2f2;
+    }
+
+    .language-switcher .fa-caret-down{
+        display: inline;
+    }
+    /* --------------- */
+    /* ----------- */
+}
+
+
+
+@media (min-width: 820px){
+    /* GIAO DIỆN MENU DROPDOWN MOBILE */
+    /* .menu-mobile{
+        display: none;
+    } */
+    /* ------------------------------ */
+
+    /* MỤC DỊCH VỤ */
+    /* DỊCH VỤ THÔNG BÁO */
+    .icon-bell, .icon-cart{
+        padding-top: 1px;
+        font-size: 25px;
+        color: #3e27d1;
+    }
+    /* ----------------- */
+
+    /* DỊCH VỤ GIỎ HÀNG */
+    .header-service__item-cart{
+        display: block !important;
+    }
+    /* ---------------- */
+    
+    /* DỊCH VỤ TÀI KHOẢN */
+    .header-service__user{
+        display: flex !important;
+    }
+
+    .user-icon{
+        position: relative;
+        line-height: 1;
+        font-size: 26px;
+        top: 1px;
+        color: #3e27d1;
+    }
+    /* ------------------ */
+    /* ----------- */
+    
+    /* GIAO DIỆN TÌM KIẾM */
+    .header-search{
+        display: flex !important;
+        height: 35px;
+        width: 100%;
+        max-width: 850px;
+        min-width: 0;
+        background-color: white;
+    }
+
+    .header-search__input{
+        width: 100%;
+        outline: none;
+        border: 1px solid #ccc;
+        border-right: none;
+        border-radius: 5px 0px 0px 5px;
+        padding-left: 10px;
+    }
+
+    .header-search__btn{
+        border: 1px solid #ccc;
+    }
+
+    .header-search__icon{
+        width: 31px;
+    }
+    /* ------------------ */
+
+    
+}
+
+@media (min-width: 1200px)
+{
+    /* GIAO DIỆN MENU MOBILE */
+    .mobile-menu{
+        display: none;
+    }
+    /* --------------------- */
+    /* CÁC CSS CHUNG CỦA CÁC DIV, SECTION BAO QUÁT */
+    .header__bar{
+        gap: 20px;
+    }
+    /* ------------------------------------------- */
+
+    /* MỤC DỊCH VỤ */
+    .header-service{
+        gap: 15px;
+    }
+
+    /* MỤC THÔNG BÁO VÀ MỤC GIỎ HÀNG */
+    .icon-bell{
+        padding-top: 1px;
+        font-size: 25px;
+        color: #3e27d1;
+    }
+    .header-service__item{
+        width: 70px;
+        text-align: center;
+        padding-top: 5px;
+    }
+    .icon-bell, .icon-cart{
+        padding-top: 1px;
+        font-size: 17px;
+        color: #3e27d1;
+    }
+    .header-service__icon{
+        display: block !important;
+        font-size: 13px;
+        margin-bottom: 0;
+        font-weight: 500;
+        color: #565a61;
+        white-space: nowrap;
+    }
+    /* -----------------------------*/
+
+    /* MỤC TÀI KHOẢN */
+    .header-service__user-icon{
+        margin-right: 8px;
+    }
+
+    .header-service__user-group-link{
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        white-space: nowrap;
+    }
+    .header-service_login, .header-service_register{
+        color: #565a61;
+        text-decoration: none;
+        font-size: 13px;
+        margin: 0px;
+        font-weight: 500;
+    }
+
+    .login-link:hover, .register-link:hover{
+        color: #3e27d1;
+    }
+    /* ------------- */
+    /* ----------- */
+
+    /* GIAO DIỆN MENU BAR DESKTOP */
+    .main-menu{
+        display: grid !important;
+        grid-template-columns: repeat(7,1fr);
+        align-items: center;
+        padding: 0 var(--menu-spacing);
+        font-size: 15px;
+        font-weight: 500;
+    }
+
+    .main-menu_item{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #5e2e91;
+        font-size: 16px;
+    }
+
+    .main-menu_item:hover{
+        color: #3e27d1;
+    }
+
+    .height-menu-bar{
+        display: block !important;
+        height: var(--height-menu-bar);
+    }
+    /* -------------------------- */
+}
+
+@media (min-width: 1500px){
+    /* CÁC CSS CHUNG CỦA CÁC DIV, SECTION BAO QUÁT */
+    .header__bar{
+        gap: 25px;
+    }
+    /* ------------------------------------------- */
+
+    /* GIAO DIỆN TÌM KIẾM */
+    .header-search{
+        max-width: 650px;
+    }
+    /* ------------------ */
+
+    /* MỤC DỊCH VỤ */
+    .hheader-service{
+        gap: 25px;
+    }
+    /* ----------- */
+
+    /* GIAO DIỆN LOGO HEADER */
+    .logo-header{
+        width: 190px;
+    }
+    /* --------------------- */
+}
+
+

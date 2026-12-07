@@ -1,0 +1,332 @@
+<section class="body-home position-relative">
+    <div class="layout-section book-container w-100 position-relative">
+
+
+
+
+
+
+        <!-- SWIPER SẢN PHẨM MỚI -->
+        <section class="book-slider book-slider--new">
+            <h2 class="book-slider__title">Sản phẩm mới</h2>
+            <div class="swiper book-slider__swiper js-swiper-new position-relative">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" *ngFor="let book of bookTest">
+                        <div class="book-slider__card">
+                            <div class="book-slider__image position-relative">
+                                <img src="assets/booktest.jpg" alt="book 1">
+                            </div>
+                            <div class="book-slider__info">
+                                <a class="book-slider__name" href="">Tên xưa gọi nhớ: Nguồn gốc, ý nghĩa tên gọi 168 xã,
+                                    phường, đặc khu tại
+                                    TP.HCM</a>
+                                <p class="book-slider__price">155.000 VND</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="book-slider__nav position-relative">
+                <div class="book-slider__arrow swiper-button-prev book-prev js-prev-new"></div>
+                <div class="book-slider__arrow swiper-button-next book-next js-next-new"></div>
+            </div>
+        </section>
+
+
+        <!-- SWIPER SẢN PHẨM ĐÁNH GIÁ CAO -->
+        <section class="book-slider book-slider--rate">
+            <h2 class="book-slider__title">Sản phẩm đánh giá cao</h2>
+            <div class="swiper book-slider__swiper position-relative js-swiper-rate">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" *ngFor="let book of bookTest">
+                        <div class="book-slider__card">
+                            <div class="book-slider__image position-relative">
+                                <img src="assets/book1.jpg" alt="book 1">
+                            </div>
+                            <div class="book-slider__info">
+                                <a class="book-slider__name" href="">Tên xưa gọi nhớ: Nguồn gốc, ý nghĩa tên gọi 168 xã,
+                                    phường, đặc khu tại
+                                    TP.HCM</a>
+                                <p class="book-slider__price">155.000 VND</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="book-slider__nav position-relative">
+                <div class="book-slider__arrow swiper-button-prev book-prev js-prev-rate"></div>
+                <div class="book-slider__arrow swiper-button-next book-next js-next-rate"></div>
+            </div>
+        </section>
+
+        <!-- SWIPER SẢN PHẨM BÁN CHẠY -->
+        <section class="book-slider book-slider--best">
+            <h2 class="book-slider__title">Sản phẩm bán chạy</h2>
+            <div class="swiper book-slider__swiper js-swiper-best position-relative">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" *ngFor="let book of bookTest">
+                        <div class="book-slider__card">
+                            <div class="book-slider__image position-relative">
+                                <img src="assets/book2.jpg" alt="book 1">
+                            </div>
+                            <div class="book-slider__info position-relative">
+                                <a class="book-slider__name" href="">Tên xưa gọi nhớ: Nguồn gốc, ý nghĩa tên gọi 168 xã,
+                                    phường, đặc khu tại
+                                    TP.HCM</a>
+                                <p class="book-slider__price">155.000 VND</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="book-slider__nav position-relative">
+                <div class="book-slider__arrow swiper-button-prev book-prev js-prev-best"></div>
+                <div class="book-slider__arrow swiper-button-next book-next js-next-best"></div>
+            </div>
+        </section>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<app-readeveryday></app-readeveryday>
+
+
+
+
+
+
+
+<!-- <section class="body-home-page position-relative">
+    <div class="row-swiper-news h-100">
+        <div class="menu-bar">
+        </div>
+        <div class="swiper-menu">
+            <ul class="dropdown_menu_type">
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách nghệ thuật sống - Tâm lý</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách văn học Việt Nam</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách văn học nước ngoài</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách thiếu nhi</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách giáo dục - Gia đình</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách lịch sử</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách văn hóa - Nghệ thuật</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách khoa học - Triết học</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách tâm linh - Tôn giáo</a>
+                </li>
+                <li class="dropdown_menu-item">
+                    <a class="dropdown_menu-item-link" href="">Sách y học - Thực dưỡng</a>
+                </li>
+            </ul>
+
+            <div class="img-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" *ngFor="let img of swiperImg">
+                        <img style="width: 100%;height: 100%;" [src]="img" alt="SwiperImage" />
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div>
+</section> -->
+
+
+
+<!-- <section>
+    <div class="promotion">
+        <div class="row-homepage grid-books">
+            <div class="promotion-title">
+                <p class="promo-title-item">FLASH SALE</p>
+                <a href="" class="title-more">Xem thêm</a>
+            </div>
+            <div class="grid-row">
+                <div class="promotion-book">
+                    <img class="img-book" src="assets/book2.jpeg" alt="">
+                    <div class="info-book-promotion">
+                        <a href="" class="name-book"> Siêu trộm quân tử</a>
+                        <div>
+                            <p class="cost-book-promotion"> 50 000 VNĐ</p>
+                            <p class="discount-value">50%</p>
+                        </div>
+                        <p class="cost-discount-book"> 100 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promotion-book">
+                    <img class="img-book" src="assets/book2.jpeg" alt="">
+                    <div class="info-book-promotion">
+                        <a href="" class="name-book"> Siêu trộm quân tử</a>
+                        <div>
+                            <p class="cost-book-promotion"> 50 000 VNĐ</p>
+                            <p class="discount-value">50%</p>
+                        </div>
+                        <p class="cost-discount-book"> 100 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promotion-book">
+                    <img class="img-book" src="assets/book2.jpeg" alt="">
+                    <div class="info-book-promotion">
+                        <a href="" class="name-book"> Siêu trộm quân tử</a>
+                        <div>
+                            <p class="cost-book-promotion"> 50 000 VNĐ</p>
+                            <p class="discount-value">50%</p>
+                        </div>
+                        <p class="cost-discount-book"> 100 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promotion-book">
+                    <img class="img-book" src="assets/book2.jpeg" alt="">
+                    <div class="info-book-promotion">
+                        <a href="" class="name-book"> Siêu trộm quân tử</a>
+                        <div>
+                            <p class="cost-book-promotion"> 50 000 VNĐ</p>
+                            <p class="discount-value">50%</p>
+                        </div>
+                        <p class="cost-discount-book"> 100 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="promotion-book">
+                    <img class="img-book" src="assets/book2.jpeg" alt="">
+                    <div class="info-book-promotion">
+                        <a href="" class="name-book"> Siêu trộm quân tử</a>
+                        <div>
+                            <p class="cost-book-promotion"> 50 000 VNĐ</p>
+                            <p class="discount-value">50%</p>
+                        </div>
+                        <p class="cost-discount-book"> 100 000 VNĐ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="book-type">
+        <div class=" row-homepage grid-books">
+            <div class="title">
+                <p class="title-item">Sách Tiếng Việt</p>
+                <a href="" class="title-more">Xem thêm</a>
+            </div>
+
+            <div class="grid-row">
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengViet.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book"> Chuyện cổ tích của vườn</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengViet.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book"> Chuyện cổ tích của vườn</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengViet.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book"> Chuyện cổ tích của vườn</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengViet.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book"> Chuyện cổ tích của vườn</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengViet.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book"> Chuyện cổ tích của vườn</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="book-type">
+        <div class="row-homepage grid-books">
+            <div class="title">
+                <p class="title-item">Sách Tiếng Anh</p>
+                <a href="" class="title-more">Xem thêm</a>
+            </div>
+
+            <div class="grid-row">
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengAnh.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book">The Apothecary Diaries 3</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengAnh.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book">The Apothecary Diaries 3</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengAnh.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book">The Apothecary Diaries 3</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengAnh.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book">The Apothecary Diaries 3</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+                <div class="books">
+                    <img class="img-book" src="assets/SachTiengAnh.jpg" alt="">
+                    <div class="info-book">
+                        <a href="" class="name-book">The Apothecary Diaries 3</a>
+                        <p class="cost-book"> 50 000 VNĐ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+</section> -->

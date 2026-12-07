@@ -1,0 +1,139 @@
+<section class="headerhome">
+    <div class="header__bar layout-section position-relative w-100">
+        <!-- MENU MOBILE -->
+        <div class="mobile-menu">
+            <button class="mobile-menu__toggle flex-center">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <!-- <ul class="mobile-menu_list">
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Trang chủ
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Sản phẩm
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Giới thiệu
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Dịch vụ
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Blog
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            Liên hệ
+                        </span>
+                    </div>
+                </li>
+                <li class="mobile-menu_item">
+                    <div class="mobile-menu_title">
+                        <span>
+                            CSKH
+                        </span>
+                    </div>
+                </li>
+            </ul> -->
+        </div>
+        <!-- ////////////////////////////////// -->
+
+
+        <div class="header__logo">
+            <img src="assets/logotymbook.png" alt="Logo-Tymbook" class="header__logo-image" width="170px">
+        </div>
+
+
+        <div class="header-search d-none">
+            <input class="header-search__input" type="text" placeholder="Nhập để tìm kiếm">
+            <button class="header-search__btn">
+                <i class="header-search__icon fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+
+
+        <div class="header-service flex-center">
+            <!-- BLOCK -->
+            <div class="header-service__item header-service__item--bell">
+                <i class="icon-bell fa-solid fa-bell"></i>
+                <p class="header-service__icon d-none">Thông báo</p>
+            </div>
+
+            <!-- BLOCK -->
+            <div class="header-service__item header-service__item-cart d-none">
+                <i class="icon-cart fa-solid fa-cart-shopping"></i>
+                <p class="header-service__icon d-none">Giỏ hàng</p>
+            </div>
+
+            <!-- FLEX -->
+            <div class="header-service__user flex-center d-none">
+                <div class="header-service__user-icon flex-center">
+                    <i class="user-icon fa-solid fa-circle-user"></i>
+                </div>
+
+                <div class="header-service__user-group-link d-none">
+                    <a href="" class="header-service_login">Đăng nhập</a>
+                    <a href="" class="header-service_register">Đăng ký</a>
+                </div>
+            </div>
+
+
+            <!-- FLEX -->
+            <div class="language-switcher flex-center d-none" (click)="toggledropdown()">
+                <span class="language-icon" [ngClass]="currLang==='vn' ? 'icon-flag-vn' : 'icon-flag-en'">
+                </span>
+                <i class="fa-solid fa-caret-down dropdown-icon"></i>
+                <ul class="language-switcher__dropdown language-dropdown" *ngIf="openDropDown">
+                    <li class="language-switcher__item" (click)="togglelang('vn')">
+                        <span class="icon-flag-vn">
+                            <p style="margin-left: 45px;">VN</p>
+                        </span>
+                    </li>
+                    <li class="language-switcher__item" (click)="togglelang('en')">
+                        <span class="icon-flag-en">
+                            <p style="margin-left: 45px;">EN</p>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- MENU DESKTOP -->
+    <div class="layout-section position-relative w-100 height-menu-bar d-none">
+        <nav class="main-menu w-100">
+            <a class="main-menu_item main-menu_item--active" style="color: #cd50fa;" href="">Home</a>
+            <a class="main-menu_item" href="">Sản phẩm</a>
+            <a class="main-menu_item" href="">Giới thiệu</a>
+            <a class="main-menu_item" href="">Dịch vụ</a>
+            <a class="main-menu_item" href="">Blog</a>
+            <a class="main-menu_item" href="">Liên hệ</a>
+            <a class="main-menu_item" href="">CSKH</a>
+        </nav>
+    </div>
+    <!-- ///////////////////////////////////// -->
+
+</section>
